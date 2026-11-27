@@ -3,7 +3,7 @@ Contributors: webholism
 Tags: gravity forms, multi column, responsive, layout, multicolumn
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JHGDAKZ2YLFLN
 Requires at least: 4.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 4.1.0
 License: GPLv3 or later
